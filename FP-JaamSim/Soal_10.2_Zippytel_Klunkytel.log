@@ -1,0 +1,88 @@
+" Soal 10.2 - Zippytel (M/M/1) vs Klunkytel (M/M/2)
+*** ERROR *** Could not find Entity: "
+
+" Ukuran kinerja: rata-rata delay antrean 100 pelanggan pertama (menit)
+*** ERROR *** Could not find Entity: "
+
+" Satuan waktu: menit. Kondisi awal: kosong dan idle. Tanpa warm-up.
+*** ERROR *** Could not find Entity: "
+
+
+RecordEdits
+
+Define ExponentialDistribution { IA_Z  SV_Z  IA_K  SV_K }
+Define SimEntity { Pelanggan }
+Define EntityGenerator { GenZ  GenK }
+Define Queue { AntreanZ  AntreanK }
+Define Server { Zippytel  Klunky1  Klunky2 }
+Define EntitySink { KeluarZ  KeluarK }
+
+" ---------- Pengaturan simulasi ----------
+*** ERROR *** Could not find Entity: "
+
+Simulation InitializationDuration { 0 min }
+Simulation RunDuration { 10000 min }
+Simulation NumberOfReplications { 5 }
+Simulation RunOutputList { { [AntreanZ].AverageQueueTime/1[min] } { [AntreanK].AverageQueueTime/1[min] } }
+
+" ---------- Distribusi (tiap distribusi punya seed berbeda -> stream independen) ----------
+*** ERROR *** Could not find Entity: "
+
+IA_Z UnitType { TimeUnit }
+IA_Z RandomSeed { 1 }
+IA_Z Mean { 1 min }
+
+SV_Z UnitType { TimeUnit }
+SV_Z RandomSeed { 2 }
+SV_Z Mean { 0.9 min }
+
+IA_K UnitType { TimeUnit }
+IA_K RandomSeed { 3 }
+IA_K Mean { 1 min }
+
+SV_K UnitType { TimeUnit }
+SV_K RandomSeed { 4 }
+SV_K Mean { 1.8 min }
+
+" ---------- Sistem Zippytel: 1 server, mean layanan 0.9 menit ----------
+*** ERROR *** Could not find Entity: "
+
+GenZ PrototypeEntity { Pelanggan }
+GenZ InterArrivalTime { IA_Z }
+GenZ MaxNumber { 100 }
+GenZ NextComponent { Zippytel }
+
+Zippytel WaitQueue { AntreanZ }
+Zippytel ServiceTime { SV_Z }
+Zippytel NextComponent { KeluarZ }
+
+" ---------- Sistem Klunkytel: 2 server paralel, satu antrean, mean layanan 1.8 menit ----------
+*** ERROR *** Could not find Entity: "
+
+GenK PrototypeEntity { Pelanggan }
+GenK InterArrivalTime { IA_K }
+GenK MaxNumber { 100 }
+GenK NextComponent { Klunky1 }
+
+Klunky1 WaitQueue { AntreanK }
+Klunky1 ServiceTime { SV_K }
+Klunky1 NextComponent { KeluarK }
+
+Klunky2 WaitQueue { AntreanK }
+Klunky2 ServiceTime { SV_K }
+Klunky2 NextComponent { KeluarK }
+
+" ---------- Posisi (hanya tata letak) ----------
+*** ERROR *** Could not find Entity: "
+
+GenZ Position { -4.0 2.0 0.0 m }
+AntreanZ Position { -2.0 2.0 0.0 m }
+Zippytel Position { 0.0 2.0 0.0 m }
+KeluarZ Position { 2.0 2.0 0.0 m }
+
+GenK Position { -4.0 -2.0 0.0 m }
+AntreanK Position { -2.0 -2.0 0.0 m }
+Klunky1 Position { 0.0 -1.0 0.0 m }
+Klunky2 Position { 0.0 -3.0 0.0 m }
+KeluarK Position { 2.0 -2.0 0.0 m }
+Input Error: 8 input errors and 0 warnings found
