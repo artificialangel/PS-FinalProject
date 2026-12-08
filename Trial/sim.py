@@ -78,3 +78,4 @@ def DD(gens, n0, Pstar, dstar, rng_list):
     for i in range(k):
         W1 = (n0 / N[i]) * (1 + math.sqrt(1 - (N[i] / n0) * (1 - (N[i] - n0) * dstar**2 / (h * h * s2[i]))))
         out.append(dict(h=h, xb1=xb1[i], s2=s2[i], N=N[i], xb2=xb2[i], W1=W1, W2=1 - W1, xt=W1 * xb1[i] + (1 - W1) * xb2[i]))
+    return out
