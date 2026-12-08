@@ -21,12 +21,14 @@
 ## Simulation Result
 
 ### Paired-t, n = 5
-> Dengan lima replikasi independen tiap sistem, rata-rata delay antrean 100 pelanggan pertama adalah 3,576 menit untuk Zippytel dan 2,514 menit untuk Klunkytel. Selisih tiap replikasi (Zippytel dikurangi Klunkytel) memiliki rata-rata 1,063 menit dan simpangan baku 2,202 menit. Dengan t(0,95; 4) = 2,132, half-width selang kepercayaan 90% adalah 2,099 menit, sehingga selang untuk ζ adalah [-1,04; 3,16] menit. Selang ini memuat 0, sehingga dengan lima replikasi belum dapat disimpulkan sistem mana yang lebih baik.
-
-A. **Resul Data Table**
 
 Compiled Result are inside [Result Data File](./simulation-result/1/10.2-A_rpt.xlsm) on `Result` page
 
-B. *Output Analysis*
-
 ![Output-Analyzer-1](images/oa-1.png)
+
+### Welch, 5 dan 10 replikasi
+
+Compiled Result are inside [Result Data File](./simulation-result\2\10.2-B_rpt.xlsm) on `Result` page
+
+### Prosedur DD
+
