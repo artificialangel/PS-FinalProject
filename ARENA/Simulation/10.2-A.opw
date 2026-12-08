@@ -1,0 +1,12 @@
+[RESOURCES]
+Server Zippytel
+Server Klunkytel
+[VARIABLES]
+Keluar Klunkytel.NumberOut
+klunkytel.NumberOut
+Keluar Zippytel.NumberOut
+Create Zippytel.NumberOut
+Create Klunkytel.NumberOut
+Zippytel.NumberOut
+Zippytel.NumberIn
+klunkytel.NumberIn
