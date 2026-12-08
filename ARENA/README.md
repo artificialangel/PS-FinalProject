@@ -32,3 +32,4 @@ Compiled Result are inside [Result Data File](./simulation-result\2\10.2-B_rpt.x
 
 ### Prosedur DD
 
+Compiled Result are inside [Result Data File](./simulation-result\3\10.2-C.xlsm) on `Result` page

@@ -1,0 +1,397 @@
+
+                                      ARENA Simulation Results
+                              naaiylahusna@gmail.com - License: STUDENT
+
+                                  Summary for Replication 1 of 500
+
+Project: ARENA-10-2-Simulation                                       Run execution date :12/ 8/2026
+Analyst: 5025241204@student.its.ac.id                                Model revision date:12/ 8/2026
+
+Replication ended at time      : 125.5547 Minutes 
+Base Time Units: Minutes
+
+                                           TALLY VARIABLES
+
+Identifier                                  Average   Half Width  Minimum    Maximum   Observations
+___________________________________________________________________________________________________
+
+Pelanggan_Z.VATime                          1.0483     (Insuf)    .00650     4.1021        100    
+Pelanggan_Z.NVATime                         .00000     (Insuf)    .00000     .00000        100    
+Pelanggan_Z.WaitTime                        5.7537     (Insuf)    .00000     12.352        100    
+Pelanggan_Z.TranTime                        .00000     (Insuf)    .00000     .00000        100    
+Pelanggan_Z.OtherTime                       .00000     (Insuf)    .00000     .00000        100    
+Pelanggan_Z.TotalTime                       6.8020     (Insuf)    1.2828     12.538        100    
+Pelanggan_K.VATime                          1.7446     (Insuf)    .00698     10.613        100    
+Pelanggan_K.NVATime                         .00000     (Insuf)    .00000     .00000        100    
+Pelanggan_K.WaitTime                        1.3391     (Insuf)    .00000     7.4152        100    
+Pelanggan_K.TranTime                        .00000     (Insuf)    .00000     .00000        100    
+Pelanggan_K.OtherTime                       .00000     (Insuf)    .00000     .00000        100    
+Pelanggan_K.TotalTime                       3.0837     (Insuf)    .00698     12.092        100    
+Zippytel.Queue.WaitingTime                  5.7537     (Insuf)    .00000     12.352        100    
+klunkytel.Queue.WaitingTime                 1.3391     (Insuf)    .00000     7.4152        100    
+
+                                     DISCRETE-CHANGE VARIABLES
+
+Identifier                                  Average   Half Width  Minimum    Maximum   Final Value
+___________________________________________________________________________________________________
+
+Pelanggan_Z.WIP                             5.4175     (Insuf)    .00000     14.000     .00000    
+Pelanggan_K.WIP                             2.4561     (Insuf)    .00000     10.000     .00000    
+Server Zippytel.NumberBusy                  .83495     (Insuf)    .00000     1.0000     .00000    
+Server Zippytel.NumberScheduled             1.0000     (Insuf)    1.0000     1.0000     1.0000    
+Server Zippytel.Utilization                 .83495     (Insuf)    .00000     1.0000     .00000    
+Server Klunkytel.NumberBusy                 1.3895     (Insuf)    .00000     2.0000     .00000    
+Server Klunkytel.NumberScheduled            2.0000     (Insuf)    2.0000     2.0000     2.0000    
+Server Klunkytel.Utilization                .69478     (Insuf)    .00000     1.0000     .00000    
+Zippytel.Queue.NumberInQueue                4.5826     (Insuf)    .00000     13.000     .00000    
+klunkytel.Queue.NumberInQueue               1.0665     (Insuf)    .00000     8.0000     .00000    
+
+                                             OUTPUTS
+
+Identifier                                   Value
+_____________________________________________________________
+
+Delay Zippytel                              5.7537    
+Delay Klunkytel                             1.3391    
+Pelanggan_Z.NumberIn                        100.00    
+Pelanggan_Z.NumberOut                       100.00    
+Pelanggan_K.NumberIn                        100.00    
+Pelanggan_K.NumberOut                       100.00    
+Server Zippytel.NumberSeized                100.00    
+Server Zippytel.ScheduledUtilization        .83495    
+Server Klunkytel.NumberSeized               100.00    
+Server Klunkytel.ScheduledUtilization       .69478    
+System.NumberOut                            200.00    
+
+Beginning replication 2 of 500
+
+                                      ARENA Simulation Results
+                              naaiylahusna@gmail.com - License: STUDENT
+
+                                  Summary for Replication 2 of 500
+
+Project: ARENA-10-2-Simulation                                       Run execution date :12/ 8/2026
+Analyst: 5025241204@student.its.ac.id                                Model revision date:12/ 8/2026
+
+Replication ended at time      : 104.72781 Minutes 
+Base Time Units: Minutes
+
+                                           TALLY VARIABLES
+
+Identifier                                  Average   Half Width  Minimum    Maximum   Observations
+___________________________________________________________________________________________________
+
+Pelanggan_Z.VATime                          .90638     (Insuf)     2.6959E-4 4.0253        100    
+Pelanggan_Z.NVATime                         .00000     (Insuf)    .00000     .00000        100    
+Pelanggan_Z.WaitTime                        2.7081     (Insuf)    .00000     10.143        100    
+Pelanggan_Z.TranTime                        .00000     (Insuf)    .00000     .00000        100    
+Pelanggan_Z.OtherTime                       .00000     (Insuf)    .00000     .00000        100    
+Pelanggan_Z.TotalTime                       3.6145     (Insuf)    .02068     11.214        100    
+Pelanggan_K.VATime                          1.8431     (Insuf)    .00102     9.3935        100    
+Pelanggan_K.NVATime                         .00000     (Insuf)    .00000     .00000        100    
+Pelanggan_K.WaitTime                        2.1389     (Insuf)    .00000     8.1670        100    
+Pelanggan_K.TranTime                        .00000     (Insuf)    .00000     .00000        100    
+Pelanggan_K.OtherTime                       .00000     (Insuf)    .00000     .00000        100    
+Pelanggan_K.TotalTime                       3.9821     (Insuf)    .20454     12.678        100    
+Zippytel.Queue.WaitingTime                  2.7081     (Insuf)    .00000     10.143        100    
+klunkytel.Queue.WaitingTime                 2.1389     (Insuf)    .00000     8.1670        100    
+
+                                     DISCRETE-CHANGE VARIABLES
+
+Identifier                                  Average   Half Width  Minimum    Maximum   Final Value
+___________________________________________________________________________________________________
+
+Pelanggan_Z.WIP                             3.4513     (Insuf)    .00000     11.000     .00000    
+Pelanggan_K.WIP                             3.8023     (Insuf)    .00000     10.000     .00000    
+Server Zippytel.NumberBusy                  .86546     (Insuf)    .00000     1.0000     .00000    
+Server Zippytel.NumberScheduled             1.0000     (Insuf)    1.0000     1.0000     1.0000    
+Server Zippytel.Utilization                 .86546     (Insuf)    .00000     1.0000     .00000    
+Server Klunkytel.NumberBusy                 1.7599     (Insuf)    .00000     2.0000     .00000    
+Server Klunkytel.NumberScheduled            2.0000     (Insuf)    2.0000     2.0000     2.0000    
+Server Klunkytel.Utilization                .87997     (Insuf)    .00000     1.0000     .00000    
+Zippytel.Queue.NumberInQueue                2.5859     (Insuf)    .00000     10.000     .00000    
+klunkytel.Queue.NumberInQueue               2.0424     (Insuf)    .00000     8.0000     .00000    
+
+                                             OUTPUTS
+
+Identifier                                   Value
+_____________________________________________________________
+
+Delay Zippytel                              2.7081    
+Delay Klunkytel                             2.1389    
+Pelanggan_Z.NumberIn                        100.00    
+Pelanggan_Z.NumberOut                       100.00    
+Pelanggan_K.NumberIn                        100.00    
+Pelanggan_K.NumberOut                       100.00    
+Server Zippytel.NumberSeized                100.00    
+Server Zippytel.ScheduledUtilization        .86546    
+Server Klunkytel.NumberSeized               100.00    
+Server Klunkytel.ScheduledUtilization       .87997    
+System.NumberOut                            200.00    
+
+Beginning replication 3 of 500
+
+                                      ARENA Simulation Results
+                              naaiylahusna@gmail.com - License: STUDENT
+
+                                  Summary for Replication 3 of 500
+
+Project: ARENA-10-2-Simulation                                       Run execution date :12/ 8/2026
+Analyst: 5025241204@student.its.ac.id                                Model revision date:12/ 8/2026
+
+Replication ended at time      : 110.71727 Minutes 
+Base Time Units: Minutes
+
+                                           TALLY VARIABLES
+
+Identifier                                  Average   Half Width  Minimum    Maximum   Observations
+___________________________________________________________________________________________________
+
+Pelanggan_Z.VATime                          1.0638     (Insuf)    .01015     4.5771        100    
+Pelanggan_Z.NVATime                         .00000     (Insuf)    .00000     .00000        100    
+Pelanggan_Z.WaitTime                        4.1774     (Insuf)    .00000     12.525        100    
+Pelanggan_Z.TranTime                        .00000     (Insuf)    .00000     .00000        100    
+Pelanggan_Z.OtherTime                       .00000     (Insuf)    .00000     .00000        100    
+Pelanggan_Z.TotalTime                       5.2412     (Insuf)    .43891     13.623        100    
+Pelanggan_K.VATime                          2.1308     (Insuf)    .02526     12.717        100    
+Pelanggan_K.NVATime                         .00000     (Insuf)    .00000     .00000        100    
+Pelanggan_K.WaitTime                        5.9018     (Insuf)    .00000     11.121        100    
+Pelanggan_K.TranTime                        .00000     (Insuf)    .00000     .00000        100    
+Pelanggan_K.OtherTime                       .00000     (Insuf)    .00000     .00000        100    
+Pelanggan_K.TotalTime                       8.0326     (Insuf)    .06518     18.312        100    
+Zippytel.Queue.WaitingTime                  4.1774     (Insuf)    .00000     12.525        100    
+klunkytel.Queue.WaitingTime                 5.9018     (Insuf)    .00000     11.121        100    
+
+                                     DISCRETE-CHANGE VARIABLES
+
+Identifier                                  Average   Half Width  Minimum    Maximum   Final Value
+___________________________________________________________________________________________________
+
+Pelanggan_Z.WIP                             4.7338     (Insuf)    .00000     15.000     .00000    
+Pelanggan_K.WIP                             7.2551     (Insuf)    .00000     15.000     .00000    
+Server Zippytel.NumberBusy                  .96083     (Insuf)    .00000     1.0000     .00000    
+Server Zippytel.NumberScheduled             1.0000     (Insuf)    1.0000     1.0000     1.0000    
+Server Zippytel.Utilization                 .96083     (Insuf)    .00000     1.0000     .00000    
+Server Klunkytel.NumberBusy                 1.9246     (Insuf)    .00000     2.0000     .00000    
+Server Klunkytel.NumberScheduled            2.0000     (Insuf)    2.0000     2.0000     2.0000    
+Server Klunkytel.Utilization                .96230     (Insuf)    .00000     1.0000     .00000    
+Zippytel.Queue.NumberInQueue                3.7730     (Insuf)    .00000     14.000     .00000    
+klunkytel.Queue.NumberInQueue               5.3305     (Insuf)    .00000     13.000     .00000    
+
+                                             OUTPUTS
+
+Identifier                                   Value
+_____________________________________________________________
+
+Delay Zippytel                              4.1774    
+Delay Klunkytel                             5.9018    
+Pelanggan_Z.NumberIn                        100.00    
+Pelanggan_Z.NumberOut                       100.00    
+Pelanggan_K.NumberIn                        100.00    
+Pelanggan_K.NumberOut                       100.00    
+Server Zippytel.NumberSeized                100.00    
+Server Zippytel.ScheduledUtilization        .96083    
+Server Klunkytel.NumberSeized               100.00    
+Server Klunkytel.ScheduledUtilization       .96230    
+System.NumberOut                            200.00    
+
+Beginning replication 4 of 500
+
+                                      ARENA Simulation Results
+                              naaiylahusna@gmail.com - License: STUDENT
+
+                                  Summary for Replication 4 of 500
+
+Project: ARENA-10-2-Simulation                                       Run execution date :12/ 8/2026
+Analyst: 5025241204@student.its.ac.id                                Model revision date:12/ 8/2026
+
+Replication ended at time      : 101.54562 Minutes 
+Base Time Units: Minutes
+
+                                           TALLY VARIABLES
+
+Identifier                                  Average   Half Width  Minimum    Maximum   Observations
+___________________________________________________________________________________________________
+
+Pelanggan_Z.VATime                          .85667     (Insuf)    .01259     4.5383        100    
+Pelanggan_Z.NVATime                         .00000     (Insuf)    .00000     .00000        100    
+Pelanggan_Z.WaitTime                        2.5902     (Insuf)    .00000     8.2289        100    
+Pelanggan_Z.TranTime                        .00000     (Insuf)    .00000     .00000        100    
+Pelanggan_Z.OtherTime                       .00000     (Insuf)    .00000     .00000        100    
+Pelanggan_Z.TotalTime                       3.4468     (Insuf)    .01948     9.2640        100    
+Pelanggan_K.VATime                          1.9399     (Insuf)    .01008     7.2748        100    
+Pelanggan_K.NVATime                         .00000     (Insuf)    .00000     .00000        100    
+Pelanggan_K.WaitTime                        1.8251     (Insuf)    .00000     5.5393        100    
+Pelanggan_K.TranTime                        .00000     (Insuf)    .00000     .00000        100    
+Pelanggan_K.OtherTime                       .00000     (Insuf)    .00000     .00000        100    
+Pelanggan_K.TotalTime                       3.7651     (Insuf)    .28038     9.0442        100    
+Zippytel.Queue.WaitingTime                  2.5902     (Insuf)    .00000     8.2289        100    
+klunkytel.Queue.WaitingTime                 1.8251     (Insuf)    .00000     5.5393        100    
+
+                                     DISCRETE-CHANGE VARIABLES
+
+Identifier                                  Average   Half Width  Minimum    Maximum   Final Value
+___________________________________________________________________________________________________
+
+Pelanggan_Z.WIP                             3.3944     (Insuf)    .00000     10.000     .00000    
+Pelanggan_K.WIP                             3.7078     (Insuf)    .00000     8.0000     .00000    
+Server Zippytel.NumberBusy                  .84363     (Insuf)    .00000     1.0000     .00000    
+Server Zippytel.NumberScheduled             1.0000     (Insuf)    1.0000     1.0000     1.0000    
+Server Zippytel.Utilization                 .84363     (Insuf)    .00000     1.0000     .00000    
+Server Klunkytel.NumberBusy                 1.9104     (Insuf)    .00000     2.0000     .00000    
+Server Klunkytel.NumberScheduled            2.0000     (Insuf)    2.0000     2.0000     2.0000    
+Server Klunkytel.Utilization                .95523     (Insuf)    .00000     1.0000     .00000    
+Zippytel.Queue.NumberInQueue                2.5507     (Insuf)    .00000     9.0000     .00000    
+klunkytel.Queue.NumberInQueue               1.7973     (Insuf)    .00000     6.0000     .00000    
+
+                                             OUTPUTS
+
+Identifier                                   Value
+_____________________________________________________________
+
+Delay Zippytel                              2.5902    
+Delay Klunkytel                             1.8251    
+Pelanggan_Z.NumberIn                        100.00    
+Pelanggan_Z.NumberOut                       100.00    
+Pelanggan_K.NumberIn                        100.00    
+Pelanggan_K.NumberOut                       100.00    
+Server Zippytel.NumberSeized                100.00    
+Server Zippytel.ScheduledUtilization        .84363    
+Server Klunkytel.NumberSeized               100.00    
+Server Klunkytel.ScheduledUtilization       .95523    
+System.NumberOut                            200.00    
+
+Beginning replication 5 of 500
+
+                                      ARENA Simulation Results
+                              naaiylahusna@gmail.com - License: STUDENT
+
+                                  Summary for Replication 5 of 500
+
+Project: ARENA-10-2-Simulation                                       Run execution date :12/ 8/2026
+Analyst: 5025241204@student.its.ac.id                                Model revision date:12/ 8/2026
+
+Replication ended at time      : 110.83527 Minutes 
+Base Time Units: Minutes
+
+                                           TALLY VARIABLES
+
+Identifier                                  Average   Half Width  Minimum    Maximum   Observations
+___________________________________________________________________________________________________
+
+Pelanggan_Z.VATime                          .90490     (Insuf)    .00182     4.9130        100    
+Pelanggan_Z.NVATime                         .00000     (Insuf)    .00000     .00000        100    
+Pelanggan_Z.WaitTime                        2.6525     (Insuf)    .00000     8.8164        100    
+Pelanggan_Z.TranTime                        .00000     (Insuf)    .00000     .00000        100    
+Pelanggan_Z.OtherTime                       .00000     (Insuf)    .00000     .00000        100    
+Pelanggan_Z.TotalTime                       3.5574     (Insuf)    .02209     9.1191        100    
+Pelanggan_K.VATime                          1.2949     (Insuf)    .03463     7.8276        100    
+Pelanggan_K.NVATime                         .00000     (Insuf)    .00000     .00000        100    
+Pelanggan_K.WaitTime                        1.3626     (Insuf)    .00000     7.9284        100    
+Pelanggan_K.TranTime                        .00000     (Insuf)    .00000     .00000        100    
+Pelanggan_K.OtherTime                       .00000     (Insuf)    .00000     .00000        100    
+Pelanggan_K.TotalTime                       2.6576     (Insuf)    .04014     11.478        100    
+Zippytel.Queue.WaitingTime                  2.6525     (Insuf)    .00000     8.8164        100    
+klunkytel.Queue.WaitingTime                 1.3626     (Insuf)    .00000     7.9284        100    
+
+                                     DISCRETE-CHANGE VARIABLES
+
+Identifier                                  Average   Half Width  Minimum    Maximum   Final Value
+___________________________________________________________________________________________________
+
+Pelanggan_Z.WIP                             3.2096     (Insuf)    .00000     11.000     .00000    
+Pelanggan_K.WIP                             2.3978     (Insuf)    .00000     10.000     .00000    
+Server Zippytel.NumberBusy                  .81643     (Insuf)    .00000     1.0000     .00000    
+Server Zippytel.NumberScheduled             1.0000     (Insuf)    1.0000     1.0000     1.0000    
+Server Zippytel.Utilization                 .81643     (Insuf)    .00000     1.0000     .00000    
+Server Klunkytel.NumberBusy                 1.1683     (Insuf)    .00000     2.0000     .00000    
+Server Klunkytel.NumberScheduled            2.0000     (Insuf)    2.0000     2.0000     2.0000    
+Server Klunkytel.Utilization                .58419     (Insuf)    .00000     1.0000     .00000    
+Zippytel.Queue.NumberInQueue                2.3932     (Insuf)    .00000     10.000     .00000    
+klunkytel.Queue.NumberInQueue               1.2294     (Insuf)    .00000     8.0000     .00000    
+
+                                             OUTPUTS
+
+Identifier                                   Value
+_____________________________________________________________
+
+Delay Zippytel                              2.6525    
+Delay Klunkytel                             1.3626    
+Pelanggan_Z.NumberIn                        100.00    
+Pelanggan_Z.NumberOut                       100.00    
+Pelanggan_K.NumberIn                        100.00    
+Pelanggan_K.NumberOut                       100.00    
+Server Zippytel.NumberSeized                100.00    
+Server Zippytel.ScheduledUtilization        .81643    
+Server Klunkytel.NumberSeized               100.00    
+Server Klunkytel.ScheduledUtilization       .58419    
+System.NumberOut                            200.00    
+
+Beginning replication 6 of 500
+SIMAN Run Controller.
+
+61.069953 Minutes>
+                                      ARENA Simulation Results
+                              naaiylahusna@gmail.com - License: STUDENT
+
+                                  Summary for Replication 6 of 500
+
+Project: ARENA-10-2-Simulation                                       Run execution date :12/ 8/2026
+Analyst: 5025241204@student.its.ac.id                                Model revision date:12/ 8/2026
+
+Replication ended at time      : 61.069953 Minutes 
+Base Time Units: Minutes
+
+                                           TALLY VARIABLES
+
+Identifier                                  Average   Half Width  Minimum    Maximum   Observations
+___________________________________________________________________________________________________
+
+Pelanggan_Z.VATime                          .88084     (Insuf)    .02249     4.2006         62    
+Pelanggan_Z.NVATime                         .00000     (Insuf)    .00000     .00000         62    
+Pelanggan_Z.WaitTime                        3.6828     (Insuf)    .00000     8.9729         62    
+Pelanggan_Z.TranTime                        .00000     (Insuf)    .00000     .00000         62    
+Pelanggan_Z.OtherTime                       .00000     (Insuf)    .00000     .00000         62    
+Pelanggan_Z.TotalTime                       4.5636     (Insuf)    .22194     9.4551         62    
+Pelanggan_K.VATime                          1.7943     (Insuf)    .00459     7.5354         59    
+Pelanggan_K.NVATime                         .00000     (Insuf)    .00000     .00000         59    
+Pelanggan_K.WaitTime                        2.2166     (Insuf)    .00000     6.6488         59    
+Pelanggan_K.TranTime                        .00000     (Insuf)    .00000     .00000         59    
+Pelanggan_K.OtherTime                       .00000     (Insuf)    .00000     .00000         59    
+Pelanggan_K.TotalTime                       4.0109     (Insuf)    .21650     10.655         59    
+Zippytel.Queue.WaitingTime                  3.6338     (Insuf)    .00000     8.9729         63    
+klunkytel.Queue.WaitingTime                 2.2677     (Insuf)    .00000     6.6488         61    
+
+                                     DISCRETE-CHANGE VARIABLES
+
+Identifier                                  Average   Half Width  Minimum    Maximum   Final Value
+___________________________________________________________________________________________________
+
+Pelanggan_Z.WIP                             4.7447     (Insuf)    .00000     11.000     4.0000    
+Pelanggan_K.WIP                             4.1214     (Insuf)    .00000     9.0000     5.0000    
+Server Zippytel.NumberBusy                  .92888     (Insuf)    .00000     1.0000     1.0000    
+Server Zippytel.NumberScheduled             1.0000     (Insuf)    1.0000     1.0000     1.0000    
+Server Zippytel.Utilization                 .92888     (Insuf)    .00000     1.0000     1.0000    
+Server Klunkytel.NumberBusy                 1.8171     (Insuf)    .00000     2.0000     2.0000    
+Server Klunkytel.NumberScheduled            2.0000     (Insuf)    2.0000     2.0000     2.0000    
+Server Klunkytel.Utilization                .90859     (Insuf)    .00000     1.0000     1.0000    
+Zippytel.Queue.NumberInQueue                3.8158     (Insuf)    .00000     10.000     3.0000    
+klunkytel.Queue.NumberInQueue               2.3042     (Insuf)    .00000     7.0000     3.0000    
+
+                                             OUTPUTS
+
+Identifier                                   Value
+_____________________________________________________________
+
+Delay Zippytel                              3.6338    
+Delay Klunkytel                             2.2677    
+Pelanggan_Z.NumberIn                        66.000    
+Pelanggan_Z.NumberOut                       62.000    
+Pelanggan_K.NumberIn                        64.000    
+Pelanggan_K.NumberOut                       59.000    
+Server Zippytel.NumberSeized                63.000    
+Server Zippytel.ScheduledUtilization        .92888    
+Server Klunkytel.NumberSeized               61.000    
+Server Klunkytel.ScheduledUtilization       .90859    
+System.NumberOut                            121.00    
+
